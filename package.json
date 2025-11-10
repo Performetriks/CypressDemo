@@ -1,0 +1,27 @@
+{
+  "name": "cypressdemo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:ui": "npx cypress run --env tags='@ui' && node cypress/support/report-generator.js",
+    "test:api": "npx cypress run --env tags='@api'",
+    "test:smoke": "npx cypress run --env tags='@smoke'",
+    "test:regression": "npx cypress run --env tags='@regression'",
+    "test:all": "npx cypress run",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^23.2.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.6",
+    "axe-core": "^4.11.0",
+    "cypress": "^15.6.0",
+    "cypress-axe": "^1.7.0",
+    "mochawesome": "^2.0.5",
+    "multiple-cucumber-html-reporter": "^3.9.3"
+  }
+}
